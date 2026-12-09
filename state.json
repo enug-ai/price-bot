@@ -1145,22 +1145,6 @@
         "onada": "2026-06-06",
         "peak": 10.72445665935817,
         "peak_date": "2026-09-23"
-      },
-      "VVV": {
-        "base": 1.1285762260646248,
-        "fired": [
-          20.0
-        ],
-        "metode": "v3",
-        "nivells": [
-          20.0,
-          40.0,
-          50.0,
-          60.0
-        ],
-        "onada": "2025-12-08",
-        "peak": 34.202658172331454,
-        "peak_date": "2026-09-21"
       }
     },
     "tancaments": {
@@ -1241,7 +1225,7 @@
         "fired": false
       },
       "NEAR|venda|6.45|diari": {
-        "eval": "2026-12-07",
+        "eval": "2026-12-08",
         "fired": false
       },
       "NEAR|venda|6.88|setmanal": {
@@ -1249,11 +1233,11 @@
         "fired": false
       },
       "NEAR|venda|7.57|diari": {
-        "eval": "2026-12-07",
+        "eval": "2026-12-08",
         "fired": false
       },
       "NEAR|venda|8.7|diari": {
-        "eval": "2026-12-07",
+        "eval": "2026-12-08",
         "fired": false
       },
       "SOL (1)|venda|277.0|setmanal": {
@@ -1269,12 +1253,12 @@
         "fired": false
       },
       "STONK|venda|0.43|diari": {
-        "eval": "2026-12-07",
+        "eval": "2026-12-08",
         "fired": false
       }
     },
     "ultim_resum": "2026-12-07",
-    "ultima_execucio": "2026-12-08T11:52+00:00"
+    "ultima_execucio": "2026-12-09T12:45+00:00"
   },
   "fast": {
     "avisos_enviats": [],
