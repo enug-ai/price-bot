@@ -1225,7 +1225,7 @@
         "fired": false
       },
       "NEAR|venda|6.45|diari": {
-        "eval": "2026-12-08",
+        "eval": "2026-12-09",
         "fired": false
       },
       "NEAR|venda|6.88|setmanal": {
@@ -1233,11 +1233,11 @@
         "fired": false
       },
       "NEAR|venda|7.57|diari": {
-        "eval": "2026-12-08",
+        "eval": "2026-12-09",
         "fired": false
       },
       "NEAR|venda|8.7|diari": {
-        "eval": "2026-12-08",
+        "eval": "2026-12-09",
         "fired": false
       },
       "SOL (1)|venda|277.0|setmanal": {
@@ -1253,12 +1253,12 @@
         "fired": false
       },
       "STONK|venda|0.43|diari": {
-        "eval": "2026-12-08",
+        "eval": "2026-12-09",
         "fired": false
       }
     },
     "ultim_resum": "2026-12-07",
-    "ultima_execucio": "2026-12-09T12:45+00:00"
+    "ultima_execucio": "2026-12-10T15:23+00:00"
   },
   "fast": {
     "avisos_enviats": [],
